@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bulky.DataAccess/Bulky.DataAccess.csproj" Id="64c105ef-4aaf-4486-9c24-9eeca1434a5e" />
+  <Project Path="Bulky.Models/Bulky.Models.csproj" Id="9e5e3cda-6d57-4e15-a9e0-44e4b38cd4b5" />
+  <Project Path="Bulky.Ultility/Bulky.Ultility.csproj" Id="e7cbb9c6-d270-41ad-97ff-28dc0790b0ac" />
+  <Project Path="BulkyWeb/BulkyWeb.csproj" />
+</Solution>
